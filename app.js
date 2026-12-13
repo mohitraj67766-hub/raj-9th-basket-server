@@ -18,7 +18,7 @@ app.use(cookieParser());
 // 3️ CORS configuration (allow frontend & send cookies)
 app.use(
   cors({
-    origin: ["https://basketnest.vercel.app","http://localhost:5173"],
+    origin: ["https://bekobasket.vercel.app","http://localhost:5173"],
     credentials: true,
   })
 );
